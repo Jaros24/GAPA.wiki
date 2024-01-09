@@ -12,6 +12,9 @@ Range anywhere from 1 to 10
 (haven't tested higher but there are diminishing returns in performance at high values)
 # -c [ Clear Output ]
 Deletes all files in `Output/` directory prior to running simulations
+# -p [ Premade Files ]
+Indicates to both tuning and parameter creation that a valid input file already exists in main directory, skips user interactions
+**Warning:** Doesn't check for validity of file, use with caution
 # -a [ Reset Simulators ]
 Deletes all simulator files in `.sims/` directory, forces a re-download and rebuild of ATTPCROOT
 # -d [ Backup Parameters ]
