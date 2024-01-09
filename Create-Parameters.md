@@ -34,6 +34,7 @@ Up to 2 particles per event type
 - second particle specified in same order
 - please don't use PDGID specification for events with only one uncertain energy.
 
+***
 
 ## Manual Parameter file generation
 ### Essential Values:
@@ -67,3 +68,7 @@ Up to 2 particles per event type
 - MediumGas : Gas medium inside detector, default is 'GADGET_5IsoAr_800'
     - Can specify any compositions (including custom ones) in simInput/templates/media.geo
 - ANY PARAMETER LOCATED IN GADGET.sim.par, see simInput/templates for default values
+
+***
+
+If the resulting origin distribution from the Efficiency fix is undesirable for your application, you can use [Image Augmentation](https://github.com/Jaros24/GADGET2/wiki/Image-Augmentation) to fix
