@@ -1,5 +1,6 @@
 # -t [ Tuning Mode ]
-See Tuning Mode Page for more info (TODO)
+Enables Tuning Mode, incompatible with `-v` and `-d`
+See [Tuning Mode Page](https://github.com/Jaros24/GADGET2/wiki/Tuning-Mode) for more info
 # -v [ Parameter Variation ]
 See Parameter Creation Page for more info (TODO)
 # -m [ Multi-Sim Quantity ]
