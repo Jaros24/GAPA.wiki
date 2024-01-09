@@ -5,7 +5,7 @@ See [Tuning Mode](https://github.com/Jaros24/GADGET2/wiki/Tuning-Mode) for more 
 # -v [ Parameter Variation ]
 Launches varied parameter creation script
 
-See [Create Parameters]() for more info
+See [Create Parameters](https://github.com/Jaros24/GADGET2/wiki/Create-Parameters) for more info
 # -m [ Multi-Sim Quantity ]
 Manually choose how many instances of ATTPCROOT to run, default value is 4.
 Range anywhere from 1 to 10
