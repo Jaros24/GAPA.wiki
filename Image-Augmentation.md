@@ -79,3 +79,6 @@ Place track anywhere on padplane
 `mirror_track = True`
 
 ![mirror_track](https://github.com/Jaros24/GADGET2/assets/97420997/bbf6f62e-8863-447c-811c-5e597574c39b)
+
+## All Augmentation Features Enabled
+![full](https://github.com/Jaros24/GADGET2/assets/97420997/b5cd2b5e-8168-414d-bf46-7e2450009ff1)
