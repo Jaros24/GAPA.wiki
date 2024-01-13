@@ -6,7 +6,7 @@ Resulting images are named with the duplication factor iteration on the front, f
 
 `run273_image_001.png` $\longrightarrow$ `0run273_image_001.png` `1run273_image_001.png` `2run273_image_001.png`
 
-All important variables for the user are in the second cell, examples of what each variable does are shown below.
+All important variables for the user are in the first cell, examples of what each variable does are shown below.
 
 # Demonstration of Features
 ### Original 1680 keV Proton: (run0277_image_126630)
