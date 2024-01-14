@@ -36,3 +36,13 @@ Measured properties of each image, `AttributesLog.csv` stores average values for
 - TracePeaks = Number of local maxima on Trace
 - TrackLength - diagonal of smallest box that contains all triggered pads
 - TrackPeaks = Number of Pads with energy higher than all neighbors
+
+# Viewing progress
+Aside from the printed best score values in the terminal, there is a notebook for visualization: `Analysis/View Tuning.ipynb`
+
+This notebook continuously regenerates plots of all the parameters and attributes over time, and generates a single combined image `tuning_view.png` in the main directory, as seen below:
+![image](https://github.com/Jaros24/GADGET2/assets/97420997/1c59ab74-3cee-4758-8017-2f5e19d3db6a)
+
+the individual plots that make up the combined view can be found in `Output/images/`
+
+**Note:** Individual images are NOT saved during tuning view, gifs are generated, but h5 and png files are removed to save on storage for long runs
