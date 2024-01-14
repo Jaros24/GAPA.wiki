@@ -52,7 +52,7 @@ track is centered on padplane unless specified otherwise
 
 ![edge_noise 11](https://github.com/Jaros24/GADGET2/assets/97420997/d8bcca04-f48a-4e12-9f67-19dbd1f9be21)
 
-`track_edge = 4 and `edge_noise = 1` High probability/magnitude edge noise up to 4 pads away from track
+`track_edge = 4` and `edge_noise = 1` High probability/magnitude edge noise up to 4 pads away from track
 
 ![edge_noise 41](https://github.com/Jaros24/GADGET2/assets/97420997/db5e39b0-9fd1-40df-b1d0-4f19b38e540f)
 
